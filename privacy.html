@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy for TypeJet voice typing</title>
+  <meta name="description" content="How TypeJet handles microphone audio, transcripts, settings and website requests. Local processing, loopback only, no cloud speech API.">
+  <link rel="canonical" href="https://s0hanbd.github.io/typejet-chrome-voice-typing/privacy.html">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#FDFCF8">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="preload" href="assets/fonts/inter-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <img class="brand-mark" src="assets/img/typejet-symbol.svg" width="35" height="35" alt="">
+        <span class="brand-word">TypeJet</span>
+        <span class="brand-desc">Voice typing</span>
+      </a>
+      <div class="header-actions">
+        <a class="btn btn-secondary btn-sm" href="./">Back to home</a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/S0hanbd/typejet-chrome-voice-typing/releases/latest">Get TypeJet</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" aria-labelledby="policy-title">
+      <div class="container prose">
+        <h1 id="policy-title">Privacy policy</h1>
+        <p class="lead">Effective 27 November 2026. TypeJet processes speech on your own Windows PC. This page explains what the extension and this website handle, and why.</p>
+
+        <h2 id="who">Who we are</h2>
+        <p>TypeJet is maintained by S0hanbd. The project lives at <a href="https://github.com/S0hanbd/typejet-chrome-voice-typing">github.com/S0hanbd/typejet-chrome-voice-typing</a>. Questions go to <a href="https://github.com/S0hanbd/typejet-chrome-voice-typing/issues">GitHub Issues</a>. No dedicated email address is published at this time.</p>
+
+        <h2 id="scope">Scope</h2>
+        <p>This policy covers the TypeJet Chrome extension, version 0.2.0, and this static marketing site. The local Python service is software you run on your own machine. It does not send data to a developer server.</p>
+
+        <h2 id="data">Data the extension handles</h2>
+        <ul>
+          <li><strong>Microphone audio.</strong> Recorded in a hidden offscreen document and sent only to the local API on <code>127.0.0.1</code> or <code>localhost</code>.</li>
+          <li><strong>Transcripts.</strong> Kept in <code>chrome.storage.session</code> until Chrome closes. The most recent transcript is shown in the popup.</li>
+          <li><strong>Settings.</strong> Stored in <code>chrome.storage.sync</code>. This includes the service URL, recording limit, silence timeout and related preferences.</li>
+          <li><strong>Active tab ID.</strong> Used to insert text into the tab where dictation started. It is not written to long-term storage.</li>
+        </ul>
+        <p>TypeJet does not read your browsing history, collect page content for any purpose other than inserting the transcript, create an account, or send analytics or telemetry.</p>
+
+        <h2 id="use">How data is used</h2>
+        <p>Audio is used for one purpose: producing a transcript with the local <code>faster-whisper</code> model. The transcript is used for one purpose: placing text at your cursor, or holding it in the popup when the page cannot accept text.</p>
+
+        <h2 id="where">Where data goes</h2>
+        <p>The extension posts audio to a loopback address on your machine, by default <code>http://127.0.0.1:8765/transcribe</code>. Loopback traffic never leaves your computer. There is no cloud speech API, no developer endpoint and no third-party recipient.</p>
+        <p>The model download during setup contacts a model repository. After setup, dictation works offline.</p>
+
+        <h2 id="retention">Retention</h2>
+        <ul>
+          <li>Temporary audio files are deleted after each transcription. Uploads are capped at 30 MB and requests run one at a time.</li>
+          <li>Transcripts remain in session storage until Chrome closes.</li>
+          <li>Settings remain until you change them, uninstall the extension or clear extension storage.</li>
+        </ul>
+
+        <h2 id="permissions">Permissions explained</h2>
+        <ul>
+          <li><code>activeTab</code> and <code>scripting</code> insert the transcript into the tab you were using.</li>
+          <li><code>offscreen</code> records the microphone in a hidden document.</li>
+          <li><code>storage</code> saves settings and the session transcript.</li>
+          <li><code>alarms</code> and <code>notifications</code> support timed recording limits and status messages.</li>
+          <li>Host permissions for <code>127.0.0.1</code> and <code>localhost</code> allow the local API call.</li>
+        </ul>
+
+        <h2 id="website">Website data</h2>
+        <p>This site is served as static files from GitHub Pages. It sets no cookies and runs no analytics at launch. GitHub may log requests for security and operations. Outbound links to GitHub and other sites are governed by those sites' policies.</p>
+
+        <h2 id="limited-use">Limited use disclosure</h2>
+        <p>TypeJet’s use of user data complies with the Chrome Web Store User Data Policy, including the Limited Use requirements. Data is used only to provide local voice typing: recording audio, transcribing it on your PC and inserting the result. It is not sold, used for advertising, used to train unrelated models, or read by humans. It is not combined with data from other sources.</p>
+
+        <h2 id="security">Security</h2>
+        <p>The local API has no authentication. Keep it bound to <code>127.0.0.1</code>, and do not expose it to your network. Any local process can call it while it runs.</p>
+
+        <h2 id="children">Children</h2>
+        <p>TypeJet is not directed at children under 13, and the project does not knowingly collect data from them.</p>
+
+        <h2 id="changes">Changes</h2>
+        <p>Material changes to this policy will be posted on this page with a revised effective date. The version of the extension described here is 0.2.0.</p>
+
+        <h2 id="contact">Contact</h2>
+        <p>Open an issue at <a href="https://github.com/S0hanbd/typejet-chrome-voice-typing/issues">github.com/S0hanbd/typejet-chrome-voice-typing/issues</a> for privacy questions or data requests.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>© 2026 TypeJet. Speech recognition by faster-whisper. Chrome is a trademark of Google LLC.</p>
+    </div>
+  </footer>
+</body>
+</html>
