@@ -625,6 +625,7 @@
   .settings-row { gap: 8px; }
   .hero-visual { min-height: 600px; }
   .hero-popup { width: 92%; right: 0; }
+  .fit-row { grid-template-columns: 1fr; gap: 4px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -642,3 +643,6 @@
 }
 
   .popup-transcript .t-head-title { font-size: 15px; font-weight: 650; letter-spacing: -0.35px; color: var(--ink); }
+
+.section-console .console-disclosure summary { color: var(--paper); }
+
