@@ -45,6 +45,11 @@
 
   function copyText(text, message) {
     const done = (copied) => { feedback.textContent = copied ? message : 'Copy failed. Select the text manually.'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => done(true)).catch(() => fallback());
+    } else {
+      fallback();
+    }
     function fallback() {
       const helper = document.createElement('textarea');
       helper.value = text;
@@ -57,11 +62,6 @@
       try { copied = document.execCommand('copy'); } catch { copied = false; }
       helper.remove();
       done(copied);
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(() => done(true)).catch(() => fallback());
-    } else {
-      fallback();
     }
   }
 
@@ -81,14 +81,14 @@
     const done = next === 'done';
 
     ui.mode.classList.toggle('live', recording);
-    ui.mode.classList.toggle('good', idle || done);
-    ui.modeIcon.querySelector('use').setAttribute('href', recording ? '#i-mic' : transcribing ? '#i-micOff' : '#i-shield');
-    ui.modeText.textContent = recording ? 'Previewing' : transcribing ? 'Processing preview' : done ? 'Preview complete' : 'Preview ready';
-    ui.title.textContent = recording ? 'Recording' : transcribing ? 'Transcribing…' : idle ? 'Ready to dictate' : 'Text inserted';
+    ui.mode.classList.toggle('good', idle);
+    ui.modeIcon.querySelector('use').setAttribute('href', recording ? '#i-mic' : transcribing ? '#i-micOff' : done ? '#i-check' : '#i-shield');
+    ui.modeText.textContent = recording ? 'Microphone on' : transcribing ? 'Microphone off' : done ? 'Last transcript' : 'Service connected';
+    ui.title.textContent = recording ? 'Recording' : transcribing ? 'Transcribing…' : 'Ready to dictate';
     ui.clockRow.hidden = !recording && !transcribing;
     ui.wave.classList.toggle('live', recording);
     ui.processing.hidden = !transcribing;
-    ui.hint.textContent = recording ? 'Stops automatically at 00:30.' : transcribing ? 'Turning the preview recording into text.' : idle ? 'Your text will appear in the selected field.' : 'Simulated preview. No microphone or network used.';
+    ui.hint.textContent = recording ? 'Stops automatically at 00:30.' : transcribing ? 'TypeJet is turning your recording into text.' : idle ? 'Your text will appear in the selected field.' : 'Simulated preview. No microphone or network used.';
     ui.shortcut.hidden = transcribing;
     ui.transcriptArea.hidden = !done;
 
@@ -130,7 +130,7 @@
     ui.transcript.textContent = '';
     ui.meta.textContent = '';
     ui.delivery.hidden = true;
-    setState('recording', 'Preview recording started.');
+    setState('recording', 'Recording started.');
     if (reduced.matches) {
       window.setTimeout(stopRecording, 700);
       return;
@@ -142,7 +142,7 @@
     if (state !== 'recording') return;
     window.clearInterval(timer);
     timer = null;
-    setState('transcribing', 'Preview stopped. Processing.');
+    setState('transcribing', 'Recording stopped. Transcribing.');
     transcribeTimer = window.setTimeout(showTranscript, reduced.matches ? 200 : 1200);
   }
 
@@ -158,7 +158,7 @@
       ui.meta.textContent = `English, ${fullTranscript.length} characters`;
       ui.delivery.hidden = false;
       showAction('replay');
-      announce('Preview complete. Text inserted at cursor.');
+      announce('Transcript inserted at cursor.');
       return;
     }
 
@@ -173,7 +173,7 @@
         typeTimer = null;
         ui.delivery.hidden = false;
         showAction('replay');
-        announce('Preview complete. Text inserted at cursor.');
+        announce('Transcript inserted at cursor.');
       }
     }, 24);
   }
@@ -185,7 +185,7 @@
     ui.transcript.textContent = '';
     ui.meta.textContent = '';
     ui.delivery.hidden = true;
-    setState('idle', 'Preview reset. Ready to dictate.');
+    setState('idle', 'Demo reset. Ready to dictate.');
     startRecording();
   }
 
@@ -200,7 +200,7 @@
   const demoCopy = el('demoCopy');
   const copyMarkup = demoCopy.innerHTML;
   demoCopy.addEventListener('click', () => {
-    copyText(fullTranscript, 'Preview transcript copied to clipboard.');
+    copyText(fullTranscript, 'Demo transcript copied to clipboard.');
     demoCopy.textContent = 'Copied';
     window.setTimeout(() => { demoCopy.innerHTML = copyMarkup; }, 1500);
   });
@@ -226,16 +226,13 @@
     setState('done');
   });
 
-  document.querySelectorAll('.faq-list details').forEach((details, index) => {
-    const summary = details.querySelector('summary');
-    const answer = details.querySelector('.faq-answer');
-    if (answer) {
-      if (!answer.id) answer.id = `faq-answer-${index + 1}`;
-      summary.setAttribute('aria-controls', answer.id);
-    }
-    summary.setAttribute('aria-expanded', String(details.open));
-    details.addEventListener('toggle', () => {
-      summary.setAttribute('aria-expanded', String(details.open));
+  document.querySelectorAll('.copy-btn[data-copy-target]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const source = el(button.dataset.copyTarget);
+      if (!source) return;
+      copyText(source.textContent, 'Command copied to clipboard.');
+      button.textContent = 'Copied';
+      window.setTimeout(() => { button.textContent = 'Copy'; }, 1500);
     });
   });
 

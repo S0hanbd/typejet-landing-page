@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Offline Voice Typing for Chrome on Windows | TypeJet</title>
-  <meta name="description" content="TypeJet turns English speech into text at your cursor with a local faster-whisper model. Private, local, and offline after setup. Free for Windows.">
+  <meta name="description" content="TypeJet turns English speech into text at your cursor with a local faster-whisper model. Private, fast, and offline after setup. Free for Windows.">
   <link rel="canonical" href="https://s0hanbd.github.io/typejet-chrome-voice-typing/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TypeJet">
-  <meta property="og:title" content="Turn your voice into text in Chrome | TypeJet">
-  <meta property="og:description" content="Speak it. Type it. Keep it local. Local English dictation on your Windows PC, with manual setup from GitHub.">
+  <meta property="og:title" content="Fast, private voice typing for Chrome | TypeJet">
+  <meta property="og:description" content="Speak it. Type it. Keep it local. Local English dictation on your Windows PC. No cloud, no account, no subscription.">
   <meta property="og:url" content="https://s0hanbd.github.io/typejet-chrome-voice-typing/">
   <meta property="og:image" content="https://s0hanbd.github.io/typejet-chrome-voice-typing/assets/img/og-typejet.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Turn your voice into text in Chrome | TypeJet">
-  <meta name="twitter:description" content="Local English dictation on your Windows PC. No cloud service, no account, no subscription.">
+  <meta name="twitter:title" content="Fast, private voice typing for Chrome | TypeJet">
+  <meta name="twitter:description" content="Speak it. Type it. Keep it local. Local English dictation on your Windows PC.">
   <meta name="twitter:image" content="https://s0hanbd.github.io/typejet-chrome-voice-typing/assets/img/og-typejet.png">
   <meta name="theme-color" content="#FDFCF8">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
@@ -35,7 +35,7 @@
     "applicationSubCategory": "Voice typing",
     "operatingSystem": "Windows 10, Windows 11",
     "softwareVersion": "0.2.0",
-    "description": "TypeJet is a Chrome and Edge extension for Windows that transcribes English speech locally with faster-whisper and inserts the text at the cursor.",
+    "description": "TypeJet is a Chrome extension for Windows that transcribes English speech locally with faster-whisper and inserts the text at the cursor.",
     "url": "https://s0hanbd.github.io/typejet-chrome-voice-typing/",
     "downloadUrl": "https://github.com/S0hanbd/typejet-chrome-voice-typing/releases/latest",
     "installUrl": "https://github.com/S0hanbd/typejet-chrome-voice-typing#setup-guide-install-typejet-on-your-pc",
@@ -61,29 +61,38 @@
     <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.7 2.7L16 9.5"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.2-4-2-5.5-2.5m11 4v-3.3a2.9 2.9 0 0 0-.8-2.2c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.3 5.6 4.4 4.4 0 0 0 18.2 2S17.1 1.7 14.5 3.5a12 12 0 0 0-5 0C6.9 1.7 5.8 2 5.8 2a4.4 4.4 0 0 0-.1 3.6A4.7 4.7 0 0 0 4 9.9c0 4.7 2.8 5.7 5.5 6a2.9 2.9 0 0 0-.8 2.2V21"/></symbol>
     <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5.5 10.5v1a6.5 6.5 0 0 0 13 0v-1M12 18v3M9 21h6"/></symbol>
-    <symbol id="i-micOff" viewBox="0 0 24 24"><path d="m3 3 18 18M9 9v2a3 3 0 0 0 5 2.2M9.1 4.8A3 3 0 0 1 15 5v5M5.5 10.5v1A6.5 6.5 0 0 0 17 15.7M18.5 10.5v1M12 18v3M9 21h6"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></symbol>
+    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></symbol>
     <symbol id="i-cursor" viewBox="0 0 24 24"><path d="m5 3 14 9-6.5 1.2L9 20z"/><path d="m12.5 13.2 3.5 6"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12.5" height="13" rx="2"/><path d="M15.5 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8.5a2 2 0 0 0 2 2h3"/></symbol>
-    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 5v5h-5"/><path d="M19.3 9a7.7 7.7 0 1 0 .3 5.4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
     <symbol id="i-device" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="1.8"/><path d="M2.5 19h19"/></symbol>
-    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M6 10h1m3 0h1m3 0h1m3 0h1M6 14h12"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5A2.5 2.5 0 0 0 4 22z"/><path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 5v5h-5"/><path d="M19.3 9a7.7 7.7 0 1 0 .3 5.4"/></symbol>
+    <symbol id="i-micOff" viewBox="0 0 24 24"><path d="m3 3 18 18M9 9v2a3 3 0 0 0 5 2.2M9.1 4.8A3 3 0 0 1 15 5v5M5.5 10.5v1A6.5 6.5 0 0 0 17 15.7M18.5 10.5v1M12 18v3M9 21h6"/></symbol>
+
   </defs></svg>
 
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top">
-        <img class="brand-mark" src="assets/img/typejet-symbol.svg" width="30" height="30" alt="">
+        <img class="brand-mark" src="assets/img/typejet-symbol.svg" width="35" height="35" alt="">
         <span class="brand-word">TypeJet</span>
+        <span class="brand-desc">Voice typing</span>
       </a>
       <nav class="header-nav" aria-label="Primary">
         <a href="#how-it-works">How it works</a>
         <a href="#demo">Demo</a>
+        <a href="#features">Features</a>
         <a href="#privacy">Privacy</a>
         <a href="#setup">Setup</a>
+        <a href="#faq">FAQ</a>
       </nav>
       <div class="header-actions">
-        <a class="header-github" href="https://github.com/S0hanbd/typejet-chrome-voice-typing"><svg class="ico" aria-hidden="true"><use href="#i-github"></use></svg>GitHub</a>
-        <a class="btn btn-primary btn-sm" href="https://github.com/S0hanbd/typejet-chrome-voice-typing#setup-guide-install-typejet-on-your-pc">Set up TypeJet</a>
+        <a class="icon-link" href="https://github.com/S0hanbd/typejet-chrome-voice-typing" aria-label="TypeJet on GitHub">
+          <svg class="ico" aria-hidden="true"><use href="#i-github"></use></svg>
+        </a>
+        <a class="btn btn-primary btn-sm" href="https://github.com/S0hanbd/typejet-chrome-voice-typing/releases/latest">Get TypeJet</a>
       </div>
     </div>
   </header>
@@ -92,73 +101,30 @@
     <section class="hero section" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <h1 id="hero-title">Turn your voice into text in Chrome.</h1>
-          <p class="hero-sub">Speak naturally and insert the transcript into supported text fields. Speech is processed locally on your Windows PC, with no cloud service, account or subscription.</p>
+          <h1 id="hero-title">Fast, private voice typing for Chrome.</h1>
+          <p class="hero-sub">Press <kbd>Ctrl+Shift+Y</kbd>, speak English, and TypeJet types it at your cursor. Transcription runs locally on your Windows PC. No cloud, no account, no subscription.</p>
           <div class="hero-actions cluster">
-            <a class="btn btn-primary" href="https://github.com/S0hanbd/typejet-chrome-voice-typing#setup-guide-install-typejet-on-your-pc">Set up TypeJet</a>
-            <a class="btn btn-secondary" href="#demo">Try the preview</a>
+            <a class="btn btn-primary" href="https://github.com/S0hanbd/typejet-chrome-voice-typing/releases/latest">Get TypeJet free</a>
+            <a class="btn btn-secondary" href="#how-it-works">See how it works</a>
           </div>
-          <p class="compatibility">Windows 10/11, Chrome 116+ or Edge, English, manual setup from GitHub.</p>
+          <ul class="meta-row" aria-label="At a glance">
+            <li>Windows 10/11</li><li>Chrome 116+</li><li>~1&nbsp;GB setup</li><li>Free &amp; open source</li>
+          </ul>
+          <p class="fine">Install from GitHub. The Chrome Web Store listing is coming later.</p>
         </div>
 
-        <div class="hero-visual" role="img" aria-label="A text editor with a spoken sentence inserted at the cursor, beside the TypeJet popup showing the transcript was inserted">
+        <div class="hero-visual" role="img" aria-label="A document editor showing meeting notes with the TypeJet popup recording a dictation and a local connection chip">
           <div class="lime-block" aria-hidden="true"></div>
           <div class="editor-mock" aria-hidden="true">
             <div class="editor-body">
               <p class="doc-heading">Meeting notes</p>
               <p class="doc-line w70"></p>
               <p class="doc-line w90"></p>
-              <p class="doc-text">Today I’m testing TypeJet. I pressed the shortcut, spoke for a few seconds, and <span class="inserted">the text appeared right here.</span><span class="caret"></span></p>
+              <p class="doc-line w55"></p>
+              <p class="doc-text">Today I’m testing TypeJet. I pressed the shortcut, spoke for a few seconds, and the text appeared right here<span class="caret"></span></p>
             </div>
           </div>
           <div class="popup-mock hero-popup" aria-hidden="true">
-            <div class="popup-brandbar">
-              <span class="mark"><i></i><i></i><i></i><i></i><i></i></span>
-              <span class="popup-brandtext"><strong>TypeJet</strong><small>Voice typing</small></span>
-              <span class="popup-gear"></span>
-            </div>
-            <div class="popup-inner">
-              <div class="popup-console">
-                <p class="mode good"><svg class="ico" aria-hidden="true"><use href="#i-shield"></use></svg>Processed locally</p>
-                <div class="clockrow"><span class="console-title">Text inserted</span></div>
-                <p class="console-hint">Your words are in the text field.</p>
-                <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <div class="captureaction"><span class="popup-action"><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>Inserted at cursor</span></div>
-              </div>
-              <section class="popup-transcript">
-                <div class="t-head"><span class="t-head-title">Last transcript</span><span class="copy-quiet">Copy</span></div>
-                <p>Today I’m testing TypeJet. I pressed the shortcut, spoke for a few seconds, and the text appeared right here.</p>
-              </section>
-            </div>
-            <div class="popup-footer"><svg class="ico" aria-hidden="true"><use href="#i-device"></use></svg>Audio stays on this device</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="proof" aria-label="TypeJet at a glance">
-      <div class="container proof-grid">
-        <p><svg class="ico" aria-hidden="true"><use href="#i-shield"></use></svg>Processed on your PC</p>
-        <p><svg class="ico" aria-hidden="true"><use href="#i-offline"></use></svg>Offline after setup</p>
-        <p><svg class="ico" aria-hidden="true"><use href="#i-github"></use></svg>Free and open source</p>
-      </div>
-    </section>
-
-    <section class="section section-quiet" id="demo" aria-labelledby="demo-title">
-      <div class="container demo-grid">
-        <div class="demo-copy">
-          <h2 id="demo-title">What does using it look like?</h2>
-          <p class="lead">Interactive preview. No microphone required, and nothing is uploaded from this page.</p>
-          <p>Start the preview to watch a short recording become text at the cursor. You can stop early or skip to the result.</p>
-          <p class="fine">This is a simulated sequence, not a speed test. Real speed depends on your CPU and clip length.</p>
-          <details class="demo-fallback">
-            <summary>What if the field cannot accept text?</summary>
-            <p>TypeJet keeps the transcript in its popup with a Copy button. You can paste it into another field. This preview shows the same fallback after insertion.</p>
-          </details>
-        </div>
-
-        <div class="demo-stage">
-          <div class="popup-mock demo-popup" id="demoPopup" data-state="done" role="group" aria-label="TypeJet popup, scripted interactive preview">
             <div class="popup-brandbar">
               <span class="mark"><i></i><i></i><i></i><i></i><i></i></span>
               <span class="popup-brandtext"><strong>TypeJet</strong><small>Voice typing</small></span>
@@ -166,137 +132,233 @@
             </div>
             <div class="popup-inner">
               <div class="popup-console">
-                <p class="mode" id="demoMode"><svg class="ico" id="demoModeIcon" aria-hidden="true"><use href="#i-shield"></use></svg><span id="demoModeText">Preview ready</span></p>
-                <div class="clockrow" id="demoClockRow" hidden>
-                  <span class="console-title" id="demoTitle">Ready to dictate</span>
-                  <span class="clock"><span id="demoClock">00:00</span> <small>/ 00:30</small></span>
-                </div>
-                <p class="console-hint" id="demoHint">Your text will appear in the selected field.</p>
-                <div class="meter" id="demoWave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <div class="processing" id="demoProcessing" hidden aria-hidden="true"><i></i><i></i><i></i></div>
-                <div class="captureaction">
-                  <button class="popup-action" type="button" data-action="start" hidden><svg class="ico" aria-hidden="true"><use href="#i-mic"></use></svg>Start preview</button>
-                  <button class="popup-action" type="button" data-action="stop" hidden><span class="stopper"></span>Stop preview</button>
-                  <button class="popup-action" type="button" data-action="replay" hidden><svg class="ico" aria-hidden="true"><use href="#i-refresh"></use></svg>Replay preview</button>
-                  <span class="shortcutnote" id="demoShortcut" hidden>or press <span class="keys"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Y</kbd></span></span>
-                </div>
+                <p class="mode live"><svg class="ico" aria-hidden="true"><use href="#i-mic"></use></svg>Microphone on</p>
+                <div class="clockrow"><span class="console-title">Recording</span><span class="clock">00:16 <small>/ 00:30</small></span></div>
+                <p class="console-hint">Stops automatically at 00:30.</p>
+                <div class="meter live" aria-hidden="true"><i style="--h:2px"></i><i style="--h:3px"></i><i style="--h:7px"></i><i style="--h:11px"></i><i style="--h:6px"></i><i style="--h:4px"></i><i style="--h:7px"></i><i style="--h:13px"></i><i style="--h:20px"></i><i style="--h:16px"></i><i style="--h:10px"></i><i style="--h:7px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:34px"></i><i style="--h:29px"></i><i style="--h:16px"></i><i style="--h:13px"></i><i style="--h:9px"></i><i style="--h:7px"></i><i style="--h:4px"></i><i style="--h:4px"></i><i style="--h:6px"></i><i style="--h:13px"></i><i style="--h:20px"></i><i style="--h:14px"></i><i style="--h:8px"></i><i style="--h:12px"></i><i style="--h:17px"></i><i style="--h:26px"></i><i style="--h:34px"></i><i style="--h:29px"></i><i style="--h:18px"></i><i style="--h:14px"></i><i style="--h:8px"></i><i style="--h:5px"></i><i style="--h:3px"></i><i style="--h:5px"></i><i style="--h:9px"></i><i style="--h:18px"></i><i style="--h:26px"></i><i style="--h:20px"></i><i style="--h:12px"></i><i style="--h:8px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:13px"></i><i style="--h:7px"></i><i style="--h:4px"></i><i style="--h:3px"></i></div>
+                <div class="captureaction"><span class="popup-action"><span class="stopper"></span>Stop recording</span><span class="shortcutnote">or press <span class="keys"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Y</kbd></span></span></div>
               </div>
-              <section class="popup-transcript" id="demoTranscriptArea">
-                <div class="t-head"><h3>Last transcript</h3><button class="copy-quiet" type="button" id="demoCopy"><svg class="ico" aria-hidden="true"><use href="#i-copy"></use></svg>Copy</button></div>
-                <p id="demoTranscript">Today I’m testing TypeJet. I pressed the shortcut, spoke for a few seconds, and the text appeared right here, without sending my voice to a cloud service.</p>
-                <p class="popup-meta" id="demoMeta"></p>
-                <p class="popup-reply" id="demoDelivery">Inserted at cursor</p>
+              <section class="popup-transcript">
+                <div class="t-head"><span class="t-head-title">Last transcript</span><span class="copy-quiet">Copy</span></div>
+                <p>Today I’m testing TypeJet. I pressed the shortcut, spoke for a few seconds, and the text appeared right here.</p>
+                <p class="popup-meta">English, 112 characters</p>
               </section>
             </div>
-            <div class="popup-footer"><svg class="ico" aria-hidden="true"><use href="#i-device"></use></svg>Audio stays on this device</div>
+          <div class="popup-footer"><svg class="ico" aria-hidden="true"><use href="#i-device"></use></svg>Audio stays on this device</div>
           </div>
-          <p class="sr-only" id="demoStatus" aria-live="polite"></p>
+          <span class="local-chip" aria-hidden="true">Local on 127.0.0.1</span>
         </div>
+      </div>
+    </section>
+
+    <section class="trust" aria-label="TypeJet at a glance">
+      <div class="container trust-grid">
+        <p><svg class="ico" aria-hidden="true"><use href="#i-shield"></use></svg>Audio stays on your PC</p>
+        <p><svg class="ico" aria-hidden="true"><use href="#i-offline"></use></svg>Works offline after setup</p>
+        <p><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>No account or subscription</p>
+        <p><svg class="ico" aria-hidden="true"><use href="#i-github"></use></svg>Open source on GitHub</p>
       </div>
     </section>
 
     <section class="section" id="how-it-works" aria-labelledby="how-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="how-title">How do I use it?</h2>
-          <p class="lead">Three actions, in the field you are already writing in.</p>
+          <h2 id="how-title">From speech to text in three steps.</h2>
+          <p>No cloud dashboard. No new editor. Just your voice, in the field you are already using.</p>
         </div>
         <ol class="steps">
           <li class="step">
             <span class="step-num" aria-hidden="true">01</span>
-            <h3>Place your cursor</h3>
-            <p>Click into a text field, textarea or editable document in Chrome or Edge.</p>
+            <h3>Press the shortcut</h3>
+            <p>Click into any editable field and press <kbd>Ctrl+Shift+Y</kbd>, or click the TypeJet toolbar icon.</p>
           </li>
           <li class="step">
             <span class="step-num" aria-hidden="true">02</span>
-            <h3>Press and speak</h3>
-            <p>Press <kbd>Ctrl+Shift+Y</kbd>, speak English, then pause or press the shortcut again to stop.</p>
+            <h3>Speak naturally</h3>
+            <p>TypeJet records in a hidden offscreen document. Pause when you are done. It stops after 5 seconds of silence by default.</p>
           </li>
           <li class="step">
             <span class="step-num" aria-hidden="true">03</span>
-            <h3>Review your text</h3>
-            <p>The transcript appears at your cursor. If the field cannot accept text, copy it from the popup.</p>
+            <h3>Keep your flow</h3>
+            <p>The transcript appears at your cursor. If the page cannot accept text, it waits in the popup with a Copy button.</p>
           </li>
         </ol>
-        <details class="small-disclosure">
-          <summary>Recording settings</summary>
-          <p>The 30-second recording limit and 5-second silence timeout are defaults. Both can be changed in the extension settings.</p>
-        </details>
+        <p class="note">Recording limit: 30 seconds by default. Both timings are configurable in Settings.</p>
+      </div>
+    </section>
+
+    <section class="section section-quiet" id="demo" aria-labelledby="demo-title">
+      <div class="container demo-grid">
+        <div class="demo-copy">
+          <h2 id="demo-title">See the popup in action.</h2>
+          <p>A scripted preview of a real dictation session. No microphone access, no audio uploaded.</p>
+          <h3>Ready when you are.</h3>
+          <p>Press start to watch a 16-second clip become text. The real extension records your microphone locally and sends the audio only to <code>127.0.0.1</code>.</p>
+          <div class="cluster demo-controls">
+            <button class="btn btn-primary" type="button" data-action="start">Start demo</button>
+            <button class="btn btn-secondary" type="button" data-action="stop" hidden>Stop recording</button>
+            <button class="btn btn-secondary" type="button" data-action="replay" hidden>Replay</button>
+          </div>
+          <p class="fine">Simulated demo. Actual transcription speed depends on your CPU and clip length.</p>
+          <ul class="setting-chips" aria-label="Default settings">
+            <li><span>Recording limit</span><strong>30&nbsp;s</strong></li>
+            <li><span>Silence timeout</span><strong>5&nbsp;s</strong></li>
+            <li><span>Model</span><strong>tiny.en on CPU</strong></li>
+          </ul>
+        </div>
+
+        <div class="demo-stage">
+          <div class="popup-mock demo-popup" id="demoPopup" data-state="done" role="group" aria-label="TypeJet popup, scripted demo">
+            <div class="popup-brandbar">
+              <span class="mark"><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="popup-brandtext"><strong>TypeJet</strong><small>Voice typing</small></span>
+              <span class="popup-gear" aria-hidden="true"></span>
+            </div>
+            <div class="popup-inner">
+              <div class="popup-console">
+                <p class="mode" id="demoMode"><svg class="ico" id="demoModeIcon" aria-hidden="true"><use href="#i-shield"></use></svg><span id="demoModeText">Service connected</span></p>
+                <div class="clockrow" id="demoClockRow" hidden>
+                  <span class="console-title" id="demoTitle">Ready to dictate</span>
+                  <span class="clock"><span id="demoClock">00:00</span> <small>/ 00:30</small></span>
+                </div>
+                <p class="console-hint" id="demoHint">Your text will appear in the selected field.</p>
+                <div class="meter" id="demoWave" aria-hidden="true"><i style="--h:2px"></i><i style="--h:3px"></i><i style="--h:7px"></i><i style="--h:11px"></i><i style="--h:6px"></i><i style="--h:4px"></i><i style="--h:7px"></i><i style="--h:13px"></i><i style="--h:20px"></i><i style="--h:16px"></i><i style="--h:10px"></i><i style="--h:7px"></i><i style="--h:12px"></i><i style="--h:21px"></i><i style="--h:34px"></i><i style="--h:29px"></i><i style="--h:16px"></i><i style="--h:13px"></i><i style="--h:9px"></i><i style="--h:7px"></i><i style="--h:4px"></i><i style="--h:4px"></i><i style="--h:6px"></i><i style="--h:13px"></i><i style="--h:20px"></i><i style="--h:14px"></i><i style="--h:8px"></i><i style="--h:12px"></i><i style="--h:17px"></i><i style="--h:26px"></i><i style="--h:34px"></i><i style="--h:29px"></i><i style="--h:18px"></i><i style="--h:14px"></i><i style="--h:8px"></i><i style="--h:5px"></i><i style="--h:3px"></i><i style="--h:5px"></i><i style="--h:9px"></i><i style="--h:18px"></i><i style="--h:26px"></i><i style="--h:20px"></i><i style="--h:12px"></i><i style="--h:8px"></i><i style="--h:11px"></i><i style="--h:17px"></i><i style="--h:13px"></i><i style="--h:7px"></i><i style="--h:4px"></i><i style="--h:3px"></i></div>
+                <div class="processing" id="demoProcessing" hidden aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="captureaction">
+                  <button class="popup-action" type="button" data-action="start" hidden><svg class="ico" aria-hidden="true"><use href="#i-mic"></use></svg>Start demo</button>
+                  <button class="popup-action" type="button" data-action="stop" hidden><span class="stopper"></span>Stop recording</button>
+                  <button class="popup-action" type="button" data-action="replay" hidden><svg class="ico" aria-hidden="true"><use href="#i-refresh"></use></svg>Replay</button>
+                  <span class="shortcutnote" id="demoShortcut">or press <span class="keys"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Y</kbd></span></span>
+                </div>
+              </div>
+              <section class="popup-transcript" id="demoTranscriptArea">
+                <div class="t-head"><h3>Last transcript</h3><button class="copy-quiet" type="button" id="demoCopy"><svg class="ico" aria-hidden="true"><use href="#i-copy"></use></svg>Copy</button></div>
+                <p id="demoTranscript">Today I’m testing TypeJet. I pressed the shortcut, spoke for a few seconds, and the text appeared right here, without sending my voice to a cloud service.</p>
+                <p class="popup-meta" id="demoMeta">English, 154 characters</p>
+                <p class="popup-reply" id="demoDelivery">Inserted at cursor</p>
+              </section>
+            </div>
+          <div class="popup-footer"><svg class="ico" aria-hidden="true"><use href="#i-device"></use></svg>Audio stays on this device</div>
+          </div>
+          <p class="sr-only" id="demoStatus" aria-live="polite"></p>
+        </div>
       </div>
     </section>
 
     <section class="section" id="features" aria-labelledby="features-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="features-title">Why use TypeJet?</h2>
-          <p class="lead">A small utility with a clear job: get spoken words into a text field without sending audio to a cloud service.</p>
+          <h2 id="features-title">Local dictation, without the compromise.</h2>
+          <p>Everything you need for fast English dictation, and nothing running in someone else’s cloud.</p>
         </div>
-        <div class="cards cards-three">
+        <div class="cards">
           <article class="card">
-            <svg class="ico" aria-hidden="true"><use href="#i-cursor"></use></svg>
-            <h3>Writes in supported fields</h3>
-            <p>Inserts text at the cursor in text inputs, textareas and contenteditable editors on normal web pages.</p>
+            <svg class="ico" aria-hidden="true"><use href="#i-bolt"></use></svg>
+            <h3>Fast by default</h3>
+            <p>English-only <code>tiny.en</code>, CPU <code>INT8</code>, and greedy decoding. Short clips usually finish in under a second on a modern PC.</p>
+          </article>
+          <article class="card">
+            <svg class="ico" aria-hidden="true"><use href="#i-offline"></use></svg>
+            <h3>Offline after setup</h3>
+            <p>The ~80&nbsp;MB model downloads once. After that, dictation works without an internet connection.</p>
           </article>
           <article class="card">
             <svg class="ico" aria-hidden="true"><use href="#i-shield"></use></svg>
-            <h3>Processes on your PC</h3>
-            <p>Recording and transcription run locally. Audio goes only to the loopback service on your machine.</p>
+            <h3>Private by design</h3>
+            <p>Audio goes only to the local service on <code>127.0.0.1</code>. No cloud speech API, account, or telemetry.</p>
           </article>
           <article class="card">
-            <svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>
-            <h3>No account to manage</h3>
-            <p>No sign-in, subscription or cloud speech service. The source is available to inspect.</p>
+            <svg class="ico" aria-hidden="true"><use href="#i-timer"></use></svg>
+            <h3>Stops when you pause</h3>
+            <p>A configurable silence timeout submits automatically. Choose 1 to 60 seconds.</p>
+          </article>
+          <article class="card">
+            <svg class="ico" aria-hidden="true"><use href="#i-cursor"></use></svg>
+            <h3>Types where you type</h3>
+            <p>Inserts at the cursor in text inputs, textareas, and contenteditable editors.</p>
+          </article>
+          <article class="card">
+            <svg class="ico" aria-hidden="true"><use href="#i-github"></use></svg>
+            <h3>Free and open source</h3>
+            <p>Inspect the code, run it on your hardware, and swap in a larger model if you want.</p>
           </article>
         </div>
-        <p class="note">Silence detection, model options and the open-source licence are documented in the <a href="https://github.com/S0hanbd/typejet-chrome-voice-typing#readme">setup guide</a>.</p>
       </div>
     </section>
 
     <section class="section section-canvas" id="fit" aria-labelledby="fit-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="fit-title">Before you install</h2>
-          <p class="lead">TypeJet is for desktop writing in a browser. It works in supported text fields such as email, chat and notes on ordinary web pages.</p>
+          <h2 id="fit-title">Built for focused writing on the web.</h2>
+          <p>If you can put a cursor in it, TypeJet can usually type into it.</p>
         </div>
-        <div class="fit-table">
-          <div class="fit-row"><span>Operating system</span><strong>Windows 10/11, 64-bit</strong></div>
-          <div class="fit-row"><span>Browser</span><strong>Chrome 116+ or Edge</strong></div>
-          <div class="fit-row"><span>Language</span><strong>English</strong></div>
-          <div class="fit-row"><span>Installation</span><strong>Manual setup from GitHub</strong></div>
-          <div class="fit-row"><span>Scope</span><strong>Browser text fields only</strong></div>
+        <ul class="chips" aria-label="Where TypeJet works">
+          <li>Email</li><li>Chat</li><li>Docs</li><li>Notes</li><li>AI prompts</li><li>Code comments</li><li>Forms</li><li>Support replies</li>
+        </ul>
+        <p class="note">Works in normal editable fields. Chrome internal pages, PDFs, iframes, and password fields are not supported.</p>
+        <div class="fit-grid">
+          <div class="fit-panel">
+            <h3>Great fit if you…</h3>
+            <ul>
+              <li>Use Windows 10/11 and Chrome or Edge</li>
+              <li>Dictate English</li>
+              <li>Care about keeping audio local</li>
+              <li>Are comfortable running a one-time setup</li>
+              <li>Want free, inspectable software</li>
+            </ul>
+          </div>
+          <div class="fit-panel fit-panel-muted">
+            <h3>Not a fit if you…</h3>
+            <ul>
+              <li>Use macOS or Linux</li>
+              <li>Need 100+ languages</li>
+              <li>Want a zero-install store extension</li>
+              <li>Need system-wide dictation outside Chrome</li>
+              <li>Need certified medical/legal transcription</li>
+            </ul>
+          </div>
         </div>
-        <p class="note">Chrome internal pages, PDFs, iframes and password fields are not supported. See the <a href="https://github.com/S0hanbd/typejet-chrome-voice-typing#troubleshooting">compatibility and troubleshooting notes</a> for details.</p>
       </div>
     </section>
 
     <section class="section section-console" id="privacy" aria-labelledby="privacy-title">
       <div class="container privacy-grid">
         <div>
-          <h2 id="privacy-title">Is my audio private?</h2>
-          <p class="console-sub">Recording and transcription happen on your PC. Audio is sent only to a local service bound to <code>127.0.0.1</code>.</p>
-          <ol class="pipeline" aria-label="Local processing stages">
-            <li>The extension records your microphone.</li>
-            <li>The local service transcribes the recording.</li>
-            <li>The transcript returns to your cursor.</li>
+          <h2 id="privacy-title">Your voice stays on your PC.</h2>
+          <p class="console-sub">TypeJet is a local pipeline, not a cloud service.</p>
+          <ol class="pipeline" aria-label="Local transcription pipeline">
+            <li>Chrome extension</li>
+            <li><span>audio blob</span>127.0.0.1:8765</li>
+            <li><span>temp file</span>faster-whisper <code>tiny.en</code></li>
+            <li><span>transcript</span>Text at your cursor</li>
           </ol>
-          <p class="console-bullets-text">Temporary audio files are deleted after each request. Service logs record model status and errors, not transcript text. Transcripts remain in session storage until Chrome closes.</p>
+          <ul class="console-bullets">
+            <li>Audio is sent only to a loopback address on your machine.</li>
+            <li>Temporary audio files are deleted after each transcription.</li>
+            <li>Transcripts stay in <code>chrome.storage.session</code> until Chrome closes.</li>
+            <li>No analytics, accounts, or cloud speech API.</li>
+            <li>The local API has no authentication. Keep it bound to <code>127.0.0.1</code>.</li>
+          </ul>
           <a class="text-link" href="privacy.html">Read the privacy policy</a>
-          <details class="console-disclosure">
-            <summary>Technical details</summary>
-            <p>Manual setup downloads an English <code>tiny.en</code> model. The service uses CPU <code>INT8</code> inference and accepts audio only on loopback. The health endpoint returns the model, device, precision and version for troubleshooting.</p>
-          </details>
         </div>
         <div class="console-side">
-          <div class="privacy-card">
-            <span class="privacy-card-title">Local boundary</span>
-            <ul>
-              <li>Chrome extension</li>
-              <li>Local Python service</li>
-              <li>Speech model on disk</li>
-              <li>Session-only transcript storage</li>
-            </ul>
+          <div class="code-block">
+            <div class="code-bar"><span>GET /health</span></div>
+            <pre><code>{
+  "status": "ok",
+  "model": "tiny.en",
+  "device": "cpu",
+  "precision": "INT8",
+  "version": "0.2.0"
+}</code></pre>
           </div>
-          <p class="fine">No analytics or telemetry are part of this build. An internet connection is used for setup and the model download, not for dictation.</p>
+          <dl class="stats">
+            <div><dt>tiny.en</dt><dd>English-only checkpoint</dd></div>
+            <div><dt>INT8</dt><dd>CPU quantization</dd></div>
+            <div><dt>~80&nbsp;MB</dt><dd>one-time model download</dd></div>
+            <div><dt>&lt;1&nbsp;s</dt><dd>typical short clip*</dd></div>
+          </dl>
+          <p class="fine">*On a modern desktop CPU. Actual speed varies with hardware and clip length.</p>
         </div>
       </div>
     </section>
@@ -304,28 +366,78 @@
     <section class="section" id="setup" aria-labelledby="setup-title">
       <div class="container">
         <div class="section-head">
-          <h2 id="setup-title">What do I need to install?</h2>
-          <p class="lead">Windows 10/11, Python 3.11, Chrome 116+ or Edge, a microphone and about 1 GB of free disk space. Internet is needed for the one-time model download.</p>
+          <h2 id="setup-title">Set up TypeJet in four steps.</h2>
+          <p>Windows 10/11, Python 3.11, Chrome 116+, about 5 minutes after the model downloads.</p>
         </div>
-        <ol class="setup-list">
-          <li class="setup-step"><span class="step-num" aria-hidden="true">01</span><div><h3>Get the code</h3><p>Download the latest release or clone the repository.</p></div></li>
-          <li class="setup-step"><span class="step-num" aria-hidden="true">02</span><div><h3>Run setup once</h3><p>Create the local environment and download the English model.</p></div></li>
-          <li class="setup-step"><span class="step-num" aria-hidden="true">03</span><div><h3>Start the local service</h3><p>Run it hidden, or use the visible window while checking everything works.</p></div></li>
-          <li class="setup-step"><span class="step-num" aria-hidden="true">04</span><div><h3>Load the extension</h3><p>Select the unpacked extension folder in Chrome, then allow microphone access.</p></div></li>
-        </ol>
-        <div class="cluster setup-actions">
-          <a class="btn btn-primary" href="https://github.com/S0hanbd/typejet-chrome-voice-typing#setup-guide-install-typejet-on-your-pc">Open setup guide</a>
-          <a class="btn btn-secondary" href="https://github.com/S0hanbd/typejet-chrome-voice-typing/releases/latest">Download latest release</a>
+        <div class="setup-list">
+          <article class="setup-step">
+            <span class="step-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Get the code</h3>
+              <p><a class="text-link" href="https://github.com/S0hanbd/typejet-chrome-voice-typing/releases/latest">Download the latest release</a> or clone the repository.</p>
+              <div class="code-block">
+                <button class="copy-btn" type="button" data-copy-target="code-clone">Copy</button>
+                <pre><code id="code-clone">git clone https://github.com/S0hanbd/typejet-chrome-voice-typing.git
+cd typejet-chrome-voice-typing</code></pre>
+              </div>
+            </div>
+          </article>
+          <article class="setup-step">
+            <span class="step-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Run setup once</h3>
+              <p>Creates <code>.venv</code>, installs dependencies, and downloads the ~80&nbsp;MB English model.</p>
+              <div class="code-block">
+                <button class="copy-btn" type="button" data-copy-target="code-setup">Copy</button>
+                <pre><code id="code-setup">.\scripts\setup.bat</code></pre>
+              </div>
+            </div>
+          </article>
+          <article class="setup-step">
+            <span class="step-num" aria-hidden="true">03</span>
+            <div>
+              <h3>Start the local service</h3>
+              <p>Runs hidden with no terminal. Logs go to <code>logs\backend.log</code>.</p>
+              <div class="code-block">
+                <button class="copy-btn" type="button" data-copy-target="code-start">Copy</button>
+                <pre><code id="code-start">.\scripts\start_backend.vbs</code></pre>
+              </div>
+              <p>Visible window, useful for the first run:</p>
+              <div class="code-block">
+                <button class="copy-btn" type="button" data-copy-target="code-visible">Copy</button>
+                <pre><code id="code-visible">.\scripts\run_backend.bat</code></pre>
+              </div>
+              <p>Optional autostart at Windows login:</p>
+              <div class="code-block">
+                <button class="copy-btn" type="button" data-copy-target="code-autostart">Copy</button>
+                <pre><code id="code-autostart">powershell -ExecutionPolicy Bypass -File ".\scripts\install_autostart.ps1"</code></pre>
+              </div>
+            </div>
+          </article>
+          <article class="setup-step">
+            <span class="step-num" aria-hidden="true">04</span>
+            <div>
+              <h3>Load the extension and allow the mic</h3>
+              <ol class="substeps">
+                <li>Open <code>chrome://extensions</code>.</li>
+                <li>Turn on <strong>Developer mode</strong>.</li>
+                <li>Click <strong>Load unpacked</strong> and select the <code>chrome-extension</code> folder.</li>
+                <li>Open TypeJet Settings → <strong>Test mic</strong> → <strong>Test connection</strong>.</li>
+              </ol>
+              <p class="callout"><strong>First dictation:</strong> Open a text field, press <kbd>Ctrl+Shift+Y</kbd>, speak, and pause. TypeJet stops after 5 seconds of silence and inserts the text.</p>
+            </div>
+          </article>
         </div>
-        <details class="small-disclosure settings-disclosure">
-          <summary>Preview the settings window</summary>
-          <section class="popup-mock settings-mock" role="img" aria-label="TypeJet settings excerpt showing a connected local service, tiny.en on CPU, a 30 second recording limit, microphone access and the Ctrl Shift Y shortcut">
+
+
+        <div class="setup-visual">
+          <section class="popup-mock settings-mock" role="img" aria-label="TypeJet settings window showing a connected local service, tiny.en on CPU, a 30 second recording limit, microphone access and the Ctrl Shift Y shortcut">
             <div class="popup-brandbar">
               <span class="mark"><i></i><i></i><i></i><i></i><i></i></span>
               <span class="popup-brandtext"><strong>TypeJet</strong><small>Voice typing</small></span>
             </div>
             <div class="settings-main">
-              <h3 class="settings-title">Settings</h3>
+              <h2 class="settings-title">Settings</h2>
               <h3>Transcription service</h3>
               <div class="settings-panel">
                 <div class="connectiontop"><span class="name"><svg class="ico" aria-hidden="true"><use href="#i-shield"></use></svg>Service connected</span><span class="fake-btn">Test connection</span></div>
@@ -334,13 +446,57 @@
               <h3>Dictation</h3>
               <div class="settings-row"><div><div class="label">Speech model</div><div class="sub">English only</div></div><span class="value">tiny.en on CPU</span></div>
               <div class="settings-row"><div><div class="label">Recording limit</div><div class="sub">Stops recording automatically.</div></div><span class="value">30 seconds</span></div>
-              <h3>Input and controls</h3>
+              <h3>Input & controls</h3>
               <div class="settings-row"><div><div class="label">Microphone</div><div class="sub">Access allowed.</div></div><span class="value">Test mic</span></div>
               <div class="settings-row"><div><div class="label">Keyboard shortcut</div><div class="sub">Change in Chrome</div></div><span class="value keys"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Y</kbd></span></div>
             </div>
             <div class="settings-foot"><span>All changes saved</span><span>Done</span></div>
           </section>
-        </details>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">System requirements for TypeJet</caption>
+            <thead><tr><th scope="col">Requirement</th><th scope="col">Detail</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">OS</th><td>Windows 10/11, 64-bit</td></tr>
+              <tr><th scope="row">Python</th><td>3.11, 64-bit, with the <code>py</code> launcher</td></tr>
+              <tr><th scope="row">Browser</th><td>Chrome 116+ (Edge also works)</td></tr>
+              <tr><th scope="row">Microphone</th><td>Any working input device</td></tr>
+              <tr><th scope="row">Disk</th><td>About 1&nbsp;GB free</td></tr>
+              <tr><th scope="row">Internet</th><td>Needed for setup/model download only</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="trouble">
+          <h3>Troubleshooting</h3>
+          <details>
+            <summary>Service offline</summary>
+            <p>Run <code>scripts\run_backend.bat</code>, check <a href="http://127.0.0.1:8765/health">http://127.0.0.1:8765/health</a>, then click Retry in the popup.</p>
+          </details>
+          <details>
+            <summary>Microphone blocked</summary>
+            <p>Open Settings → Test mic, then check Windows → Privacy &amp; security → Microphone.</p>
+          </details>
+          <details>
+            <summary>Text does not appear</summary>
+            <p>Use a text input, textarea, or contenteditable. Not <code>chrome://</code>, PDFs, iframes, or password fields.</p>
+          </details>
+          <details>
+            <summary>First run is slow</summary>
+            <p>The model downloads once (~80&nbsp;MB). Later clips are faster.</p>
+          </details>
+          <details>
+            <summary>Stops too early or not at all</summary>
+            <p>Adjust Silence timeout in Settings, reduce background noise, or stop manually with the shortcut.</p>
+          </details>
+        </div>
+
+        <div class="cluster setup-actions">
+          <a class="btn btn-primary" href="https://github.com/S0hanbd/typejet-chrome-voice-typing/releases/latest">Download latest release</a>
+          <a class="btn btn-secondary" href="https://github.com/S0hanbd/typejet-chrome-voice-typing#setup-guide-install-typejet-on-your-pc">Read setup guide</a>
+        </div>
       </div>
     </section>
 
@@ -351,43 +507,66 @@
         </div>
         <div class="faq-list">
           <details open>
-            <summary>What do I need to run TypeJet?</summary>
-            <div class="faq-answer" id="faq-a1"><p>Windows 10/11, Python 3.11, Chrome 116+ or Edge, a microphone and about 1 GB of free disk space. Setup needs internet access for the model download.</p></div>
+            <summary>Is TypeJet really offline?</summary>
+            <p>Yes, after the one-time setup and model download. Recording and transcription then run on your PC without an internet connection.</p>
           </details>
           <details>
-            <summary>Does my audio leave my PC?</summary>
-            <div class="faq-answer" id="faq-a2"><p>No. The extension sends audio only to the local service on <code>127.0.0.1</code> or <code>localhost</code>. Temporary audio files are deleted after each request.</p></div>
+            <summary>Does my audio go to the cloud?</summary>
+            <p>No. The extension sends audio only to the local service on <code>127.0.0.1</code> or <code>localhost</code>. There is no cloud speech API.</p>
           </details>
           <details>
             <summary>Which languages are supported?</summary>
-            <div class="faq-answer" id="faq-a3"><p>English only in this build. The bundled model is <code>tiny.en</code>. Larger English models are documented in the setup guide.</p></div>
+            <p>English only in this build. The bundled model is <code>tiny.en</code>.</p>
           </details>
           <details>
-            <summary>How is it installed?</summary>
-            <div class="faq-answer" id="faq-a4"><p>Manually from GitHub. There is no Chrome Web Store listing, so the setup guide walks through loading the unpacked extension.</p></div>
+            <summary>What do I need to install?</summary>
+            <p>Windows 10/11, Python 3.11, Chrome 116+, a microphone, and about 1&nbsp;GB of free disk space.</p>
+          </details>
+          <details>
+            <summary>Does it work in Google Docs, Gmail, or Slack?</summary>
+            <p>It works in normal editable fields on web pages, including many text inputs, textareas, and contenteditable editors. It does not work on <code>chrome://</code> pages, the PDF viewer, iframes, or password fields.</p>
           </details>
           <details>
             <summary>How fast is transcription?</summary>
-            <div class="faq-answer" id="faq-a5"><p>Speed depends on your CPU and clip length. We do not publish a universal timing claim; the preview on this page is simulated.</p></div>
+            <p>Short clips usually finish in under a second on a modern desktop CPU. Speed depends on your hardware and clip length; larger models are slower but more accurate.</p>
           </details>
           <details>
-            <summary>Where can I type?</summary>
-            <div class="faq-answer" id="faq-a6"><p>In text inputs, textareas and contenteditable editors on ordinary web pages. Chrome internal pages, PDFs, iframes and password fields are not supported.</p></div>
+            <summary>Can I use a more accurate model?</summary>
+            <p>Yes. Set <code>WHISPER_MODEL=base.en</code> or <code>small.en</code> before starting the service. <code>tiny.en</code> is the default for speed.</p>
+          </details>
+          <details>
+            <summary>Why does it stop recording by itself?</summary>
+            <p>The silence timeout submits after 5 seconds of silence by default, and the recording limit stops at 30 seconds. Both are configurable in Settings.</p>
+          </details>
+          <details>
+            <summary>Is TypeJet on the Chrome Web Store?</summary>
+            <p>Not yet. The current install is manual from GitHub. If a store listing goes live, this page will link to it.</p>
+          </details>
+          <details>
+            <summary>Is it free?</summary>
+            <p>Yes. TypeJet is free and open source, with no account or subscription.</p>
+          </details>
+          <details>
+            <summary>Does it work on Mac or Linux?</summary>
+            <p>No. This build targets Windows 10/11 with Chrome.</p>
+          </details>
+          <details>
+            <summary>How do I update?</summary>
+            <p>Run <code>git pull</code>, refresh the extension on <code>chrome://extensions</code>, and restart the local service.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <section class="section-cta" aria-labelledby="cta-title">
-      <div class="container">
-        <div class="cta-panel">
-          <h2 id="cta-title">Ready to try it?</h2>
-          <p>Windows 10/11, Chrome 116+ or Edge, English, manual setup from GitHub.</p>
-          <div class="cluster">
-            <a class="btn btn-dark" href="https://github.com/S0hanbd/typejet-chrome-voice-typing#setup-guide-install-typejet-on-your-pc">Set up TypeJet</a>
-            <a class="btn btn-outline-dark" href="https://github.com/S0hanbd/typejet-chrome-voice-typing">View source on GitHub</a>
-          </div>
+    <section class="section section-cta" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <h2 id="cta-title">Stop typing. Start talking.</h2>
+        <p>TypeJet is free, local, and open source. Bring your PC and your voice.</p>
+        <div class="cluster">
+          <a class="btn btn-dark" href="https://github.com/S0hanbd/typejet-chrome-voice-typing/releases/latest">Get TypeJet free</a>
+          <a class="btn btn-outline-dark" href="https://github.com/S0hanbd/typejet-chrome-voice-typing">View source on GitHub</a>
         </div>
+        <p class="fine">Windows 10/11, Chrome 116+, English only</p>
       </div>
     </section>
   </main>
@@ -395,16 +574,23 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="#top"><img class="brand-mark" src="assets/img/typejet-symbol.svg" width="30" height="30" alt=""><span class="brand-word">TypeJet</span></a>
+        <a class="brand" href="#top">
+          <img class="brand-mark" src="assets/img/typejet-symbol.svg" width="35" height="35" alt="">
+          <span class="brand-word">TypeJet</span>
+        </a>
         <p>Speak it. Type it. Keep it local.</p>
       </div>
       <nav aria-labelledby="footer-product">
         <h2 id="footer-product">Product</h2>
-        <a href="#how-it-works">How it works</a><a href="#demo">Demo</a><a href="#privacy">Privacy</a><a href="#setup">Setup</a><a href="#faq">FAQ</a>
+        <a href="#how-it-works">How it works</a><a href="#demo">Demo</a><a href="#features">Features</a><a href="#setup">Setup</a><a href="#faq">FAQ</a>
+      </nav>
+      <nav aria-labelledby="footer-resources">
+        <h2 id="footer-resources">Resources</h2>
+        <a href="https://github.com/S0hanbd/typejet-chrome-voice-typing#readme">Documentation</a><a href="https://github.com/S0hanbd/typejet-chrome-voice-typing/releases">Releases</a><a href="privacy.html">Privacy</a><a href="#troubleshooting">Troubleshooting</a>
       </nav>
       <nav aria-labelledby="footer-project">
         <h2 id="footer-project">Project</h2>
-        <a href="https://github.com/S0hanbd/typejet-chrome-voice-typing#readme">Documentation</a><a href="https://github.com/S0hanbd/typejet-chrome-voice-typing/releases">Releases</a><a href="https://github.com/S0hanbd/typejet-chrome-voice-typing/issues">Issues</a><a href="https://github.com/S0hanbd/typejet-chrome-voice-typing/blob/main/LICENSE">License</a><a href="https://github.com/S0hanbd/typejet-chrome-voice-typing#troubleshooting">Troubleshooting</a>
+        <a href="https://github.com/S0hanbd/typejet-chrome-voice-typing">GitHub</a><a href="https://github.com/S0hanbd/typejet-chrome-voice-typing/issues">Issues</a><a href="https://github.com/S0hanbd/typejet-chrome-voice-typing/blob/main/LICENSE">License</a><span>Version 0.2.0</span>
       </nav>
     </div>
     <div class="container footer-bottom">
